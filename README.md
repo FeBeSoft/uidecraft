@@ -40,7 +40,7 @@ En développement, pas encore diffusé : le code sera publié ici avec la premi�
 
 ## Liens / Links
 
-- Site : [uidecraft.fe-be.fr](http://uidecraft.fe-be.fr)
+- Site : [uidecraft.fe-be.fr](https://uidecraft.fe-be.fr)
 - Contact : uidecraft@fe-be.fr
 - Soutien / Support : [Patreon FeBeSoft](https://www.patreon.com/c/FeBeSoft) (le logiciel est et restera gratuit / the software is and will remain free)
 
