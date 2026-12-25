@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/statut-en%20d%C3%A9veloppement-orange" alt="Statut : en développement">
+  <img src="https://img.shields.io/badge/statut-alpha-orange" alt="Statut : alpha">
   <img src="https://img.shields.io/badge/Rust-egui-blue" alt="Rust / egui">
   <img src="https://img.shields.io/badge/licence-GPL--3.0-green" alt="GPL-3.0">
 </p>
@@ -32,11 +32,23 @@ Il sert à concevoir les interfaces des logiciels FeBe (MakerCraft, Isel Jog, c2
 
 *UIdeCraft brings the Delphi workflow to egui: drag-and-drop form designer, property inspector, live preview, and generated code that keeps your hand-written code intact.*
 
-## Statut / Status
+## Télécharger / Download
 
-En développement, pas encore diffusé : le code sera publié ici avec la première version utilisable.
+La première version, **0.1.0 alpha**, est dans les [Releases](https://github.com/FeBeSoft/uidecraft/releases) : un zip pour Windows 64 bits, sans installation. Dézippez tout le dossier et lancez `uidecraft.exe`. L'exe n'est pas signé, Windows peut afficher un avertissement au premier lancement.
 
-*In development, not yet released: the source code will be published here with the first usable version.*
+C'est une alpha, faite pour essayer l'outil et donner son avis. Le format des fiches peut encore changer : gardez une copie de vos projets. L'interface est en français seulement, et la fiche ne suit pas encore le thème clair ou sombre de l'IDE.
+
+*First alpha, Windows 64-bit, no installer, unsigned. The form format may still change, and the interface is in French only for now.*
+
+## Compiler / Build
+
+Il faut [Rust](https://rustup.rs) et, sous Windows, les outils C++ de Visual Studio. C'est aussi ce qu'il faut pour compiler les projets générés.
+
+```
+cargo run --release -p uidecraft
+```
+
+Le [guide](docs/guide.md) décrit l'espace de travail, les projets générés, les composants perso et les raccourcis.
 
 ## Liens / Links
 
@@ -44,7 +56,11 @@ En développement, pas encore diffusé : le code sera publié ici avec la premi�
 - Contact : uidecraft@fe-be.fr
 - Soutien / Support : [Patreon FeBeSoft](https://www.patreon.com/c/FeBeSoft) (le logiciel est et restera gratuit / the software is and will remain free)
 
-Licence prévue / Planned license : GPL-3.0
+## Licence / License
+
+UIdeCraft est sous GPL-3.0 ou ultérieure. La bibliothèque `uidecraft-runtime`, intégrée aux applis que vous créez, est sous MIT ou Apache-2.0, au choix : vous diffusez vos applis sous la licence que vous voulez, et le code généré vous appartient.
+
+*UIdeCraft is GPL-3.0-or-later. The `uidecraft-runtime` library linked into your apps is MIT or Apache-2.0, so you may license your own apps as you like.*
 
 ## Remerciements / Credits
 

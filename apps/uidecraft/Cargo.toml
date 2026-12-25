@@ -1,0 +1,25 @@
+[package]
+name = "uidecraft"
+description = "UIdeCraft - concepteur d'interfaces egui façon Delphi (FeBe)"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+
+[dependencies]
+eframe.workspace = true
+egui_extras.workspace = true
+image.workspace = true
+rfd.workspace = true
+toml.workspace = true
+serde.workspace = true
+ron.workspace = true
+uidecraft-runtime.workspace = true
+uidecraft-codegen.workspace = true
+
+[lints]
+workspace = true
+
+[build-dependencies]
+winresource = "0.1"

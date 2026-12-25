@@ -1,0 +1,37 @@
+# Composants perso pour UIdeCraft
+# Chaque [[composant]] ajoute une entrée dans la palette (onglet « categorie »).
+# Les types de valeur sont déduits : true/false = case, 12 = entier, 1.5 = réel,
+# "#RRGGBB" = couleur, ["a", "b"] = liste de choix (le premier est la valeur par défaut).
+# À l'exécution, le composant est dessiné en substitut coloré, jusqu'à ce que ton
+# application fournisse son rendu avec host.register_renderer("Oscilloscope", ...).
+
+[[composant]]
+type = "Oscilloscope"
+categorie = "Perso"
+description = "Trace de signaux (exemple de plugin)"
+largeur = 240
+hauteur = 140
+couleur = "#3B82F6"
+conteneur = false
+evenements = ["OnClick", "OnTrigger"]
+
+[composant.proprietes]
+Caption = "Oscillo"
+Echelle = 1.0
+Canaux = 2
+Actif = true
+Mode = ["Normal", "Auto", "Unique"]
+CouleurTrace = "#22C55E"
+
+[[composant]]
+type = "CarteCapteurs"
+categorie = "Perso"
+description = "Cadre pour regrouper des capteurs (exemple de conteneur)"
+largeur = 260
+hauteur = 160
+couleur = "#F97316"
+conteneur = true
+evenements = []
+
+[composant.proprietes]
+Titre = "Capteurs"

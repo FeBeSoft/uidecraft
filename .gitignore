@@ -1,0 +1,12 @@
+/target/
+**/*.rs.bk
+*.pdb
+.vs/
+.idea/
+.vscode/
+*.log
+desktop.ini
+Thumbs.db
+
+# essais locaux (projets générés pour test)
+/_essais/
